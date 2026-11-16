@@ -1,0 +1,31 @@
+class Solution {
+    public int[] nextGreaterElements(int[] nums) {
+        int n=nums.length;
+        int [] ans=new int[n];
+
+        Stack<Integer> st=new Stack<>();
+
+
+        for(int i=2*n;i>=0;i--){
+            int index=i%n;
+            while(!st.isEmpty() && st.peek()<=nums[index]){
+                st.pop();
+
+            }
+            if(index<n){
+                if(!st.isEmpty()){
+                    ans[index]=st.peek();
+                }
+                else{
+                    ans[index]=-1;
+                }
+
+            }
+            st.push(nums[index]);
+            
+
+        }
+        return ans;
+        
+    }
+}
