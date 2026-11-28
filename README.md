@@ -9,6 +9,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0054-spiral-matrix) |
+| [0088-merge-sorted-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0162-find-peak-element) |
 | [0200-number-of-islands](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0200-number-of-islands) |
@@ -34,6 +35,7 @@
 | ------- |
 | [0015-3sum](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0141-linked-list-cycle) |
 | [0344-reverse-string](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0344-reverse-string) |
 | [0845-longest-mountain-in-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0845-longest-mountain-in-array) |
@@ -43,6 +45,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0015-3sum) |
+| [0088-merge-sorted-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0347-top-k-frequent-elements) |
