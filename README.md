@@ -31,6 +31,7 @@
 | [1266-minimum-time-visiting-all-points](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/1266-minimum-time-visiting-all-points) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1480-running-sum-of-1d-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -163,6 +164,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [1480-running-sum-of-1d-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/1480-running-sum-of-1d-array) |
 ## Counting
 |  |
 | ------- |
