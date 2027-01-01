@@ -18,6 +18,7 @@
 | [0217-contains-duplicate](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0268-missing-number) |
+| [0303-range-sum-query-immutable](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0496-next-greater-element-i) |
@@ -164,6 +165,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0303-range-sum-query-immutable](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/1480-running-sum-of-1d-array) |
 ## Counting
 |  |
@@ -219,4 +221,8 @@
 | [0496-next-greater-element-i](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0739-daily-temperatures) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/SahilSrivastava7/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
